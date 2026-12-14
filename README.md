@@ -6,6 +6,9 @@
 
 A CLI and client library to manage network devices written in [Go][website-go].
 
+> [!WARNING]
+> This project is deprecated in favor of `up network switch <cmd>`, which is part of the [`up` CLI][github-up]. It will not receive any further updates.
+
 ## CLI 🦾
 
 Make sure to have [Go][website-go] installed and follow the instructions below to install it.
@@ -112,3 +115,4 @@ This project is licensed under the terms of the [MIT license](./LICENSE.md).
 [github-tabacha-prosafe]: https://github.com/tabacha/ProSafeLinux
 [github-rhulme-prosafe]: https://github.com/rhulme/ProSafeLinux
 [website-go]: https://go.dev
+[github-up]: https://github.com/nicklasfrahm-dev/platform/tree/main/cmd/up
