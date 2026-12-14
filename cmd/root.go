@@ -1,6 +1,7 @@
 package cmd
 
 import (
+	"fmt"
 	"os"
 	"time"
 
@@ -51,6 +52,10 @@ func init() {
 
 // Execute starts the invocation of the command line interface.
 func Execute() {
+	fmt.Fprintln(os.Stderr, "Warning: netadm is deprecated in favor of `up network switch <cmd>`.")
+	fmt.Fprintln(os.Stderr, "See https://github.com/nicklasfrahm-dev/platform/tree/main/cmd/up for details.")
+	fmt.Fprintln(os.Stderr)
+
 	if err := rootCmd.Execute(); err != nil {
 		os.Exit(1)
 	}
